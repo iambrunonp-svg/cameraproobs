@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">OBS Cam USB</string>
+    <string name="permission_title">Acesso à Câmera e Microfone</string>
+    <string name="permission_rationale">O OBS Cam USB precisa da câmera para transmitir vídeo em alta resolução via USB ao OBS Studio e gravar em até 4K, além do microfone para capturar áudio nas gravações.</string>
+    <string name="permission_grant_button">Conceder Permissões</string>
+    <string name="permission_camera_denied">Permissão de câmera necessária para iniciar o visor.</string>
+
+    <string name="status_usb_connected">USB CONECTADO</string>
+    <string name="status_usb_waiting">AGUARDANDO USB</string>
+    <string name="status_streaming_live">AO VIVO OBS</string>
+    <string name="status_recording_4k">GRAVANDO</string>
+
+    <string name="cd_switch_lens">Alternar lente da câmera</string>
+    <string name="cd_usb_settings">Configurar conexão USB OBS</string>
+    <string name="cd_isp_settings">Ajustes de processamento e imagem</string>
+    <string name="cd_grid_overlay">Alternar guias e zonas seguras</string>
+    <string name="cd_focus_peaking">Alternar pico de foco</string>
+    <string name="cd_start_stream">Iniciar transmissão USB</string>
+    <string name="cd_stop_stream">Parar transmissão USB</string>
+    <string name="cd_record_start">Iniciar gravação</string>
+    <string name="cd_record_stop">Parar gravação</string>
+    <string name="cd_open_gallery">Abrir último vídeo gravado</string>
+    <string name="cd_copy_command">Copiar comando ou URL</string>
+</resources>

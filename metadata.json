@@ -1,0 +1,6 @@
+{
+  "name": "OBS Cam USB",
+  "description": "Transmissor de câmera USB de baixa latência para OBS Studio e gravador 4K com controles manuais de foco, exposição, ISP limpo e proporções para redes sociais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
